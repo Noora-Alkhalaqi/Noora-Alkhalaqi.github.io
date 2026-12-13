@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Noora Alkhalaqi | Data Scientist, Cybersecurity Graduate, Python Developer</title>
   <meta name="description" content="Portfolio of Noora Alkhalaqi: a Data Scientist and Cybersecurity graduate with practical experience in Python, machine learning, data analysis and API integration.">
-
+ 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Noora Alkhalaqi | Data Scientist, Cybersecurity Graduate, Python Developer">
   <meta property="og:description" content="Combining data science and cybersecurity to analyze data, solve complex problems and build secure, intelligent technology solutions.">
-
+ 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
+ 
   <!-- Runs before first paint: restores the saved theme and cleanly hides any image that fails to load -->
   <script>
     (function () {
@@ -23,7 +23,7 @@
         var saved = localStorage.getItem('theme');
         if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
       } catch (e) { /* storage unavailable: stay on light */ }
-
+ 
       window.hideBrokenImage = function (img) {
         var media = img.closest('[data-media]');
         if (media) {
@@ -51,7 +51,7 @@
       }, true);
     })();
   </script>
-
+ 
   <style>
     /* ---------- Tokens ---------- */
     :root {
@@ -82,7 +82,7 @@
       --header-h: 64px;
       color-scheme: light;
     }
-
+ 
     :root[data-theme="dark"] {
       --bg: #150C1B;
       --surface: #1E1227;
@@ -105,11 +105,11 @@
       --shadow-hard: rgba(0, 0, 0, 0.45);
       color-scheme: dark;
     }
-
+ 
     /* ---------- Base ---------- */
     *, *::before, *::after { box-sizing: border-box; }
     [hidden] { display: none !important; }
-
+ 
     html {
       scroll-padding-top: calc(var(--header-h) + 16px);
       -webkit-text-size-adjust: 100%;
@@ -117,7 +117,7 @@
     @media (prefers-reduced-motion: no-preference) {
       html { scroll-behavior: smooth; }
     }
-
+ 
     body {
       margin: 0;
       background: var(--bg);
@@ -128,11 +128,11 @@
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
-
+ 
     img { display: block; max-width: 100%; }
     p { margin: 0 0 1em; }
     ul { margin: 0; padding: 0; list-style: none; }
-
+ 
     a {
       color: var(--link);
       text-decoration-thickness: 1px;
@@ -140,18 +140,18 @@
       transition: color 0.15s ease, text-decoration-color 0.15s ease;
     }
     a:hover { text-decoration-thickness: 2px; }
-
+ 
     :focus-visible {
       outline: 3px solid var(--focus);
       outline-offset: 3px;
       border-radius: 3px;
     }
-
+ 
     .wrap {
       width: min(1120px, 100% - (var(--gutter) * 2));
       margin-inline: auto;
     }
-
+ 
     .sr-only {
       position: absolute;
       width: 1px; height: 1px;
@@ -161,7 +161,7 @@
       white-space: nowrap;
       border: 0;
     }
-
+ 
     .skip-link {
       position: absolute;
       left: var(--gutter);
@@ -174,7 +174,7 @@
       border-radius: 4px;
     }
     .skip-link:focus { top: 12px; }
-
+ 
     /* ---------- Header and navigation ---------- */
     .site-header {
       position: sticky;
@@ -202,7 +202,7 @@
       text-decoration: none;
     }
     .brand:hover { text-decoration: none; }
-
+ 
     .contact-icons { display: flex; gap: 6px; }
     .contact-icons .icon-btn { width: 40px; height: 40px; text-decoration: none; }
     .contact-icons .icon-btn svg { width: 18px; height: 18px; }
@@ -210,7 +210,7 @@
       .brand { display: none; }
       .tools { margin-left: auto; }
     }
-
+ 
     .nav-list { display: flex; gap: 6px; }
     .nav-list a {
       display: block;
@@ -228,7 +228,7 @@
       text-decoration-thickness: 2px;
       text-underline-offset: 0.35em;
     }
-
+ 
     .tools { display: flex; gap: 8px; }
     .icon-btn {
       display: inline-grid;
@@ -252,7 +252,7 @@
     :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
     :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
     .nav-toggle { display: none; }
-
+ 
     @media (max-width: 859px) {
       .nav-toggle { display: inline-grid; }
       .nav-list {
@@ -279,7 +279,7 @@
       .bar { order: 0; }
       .tools { order: 2; }
     }
-
+ 
     /* ---------- Hero ---------- */
     .hero {
       position: relative;
@@ -299,7 +299,7 @@
       pointer-events: none;
     }
     .hero .wrap { position: relative; }
-
+ 
     .term {
       display: inline-flex;
       flex-wrap: wrap;
@@ -323,7 +323,7 @@
       animation: blink 1.1s steps(1) infinite;
     }
     @keyframes blink { 50% { opacity: 0; } }
-
+ 
     .hero h1 {
       margin: 0 0 clamp(16px, 2.5vw, 24px);
       color: var(--plum);
@@ -333,7 +333,7 @@
       line-height: 1;
       letter-spacing: -0.025em;
     }
-
+ 
     .role {
       display: grid;
       gap: 2px;
@@ -351,7 +351,7 @@
         color: var(--muted);
       }
     }
-
+ 
     .statement {
       max-width: 62ch;
       margin: 0 0 clamp(28px, 4vw, 40px);
@@ -359,7 +359,7 @@
       line-height: 1.65;
       text-wrap: pretty;
     }
-
+ 
     /* ---------- Buttons ---------- */
     .btn {
       display: inline-flex;
@@ -388,7 +388,7 @@
       background: transparent;
       color: var(--link);
     }
-
+ 
     /* ---------- Sections ---------- */
     .section {
       padding: clamp(56px, 9vw, 104px) 0;
@@ -399,7 +399,7 @@
       .split { grid-template-columns: 200px minmax(0, 1fr); gap: 56px; }
       .split-label { position: sticky; top: calc(var(--header-h) + 32px); align-self: start; }
     }
-
+ 
     h2 {
       margin: 0;
       color: var(--plum);
@@ -416,14 +416,14 @@
       font-size: 1.375rem;
       line-height: 1.25;
     }
-
+ 
     .lead {
       max-width: 62ch;
       font-size: 1.1875rem;
       line-height: 1.7;
       text-wrap: pretty;
     }
-
+ 
     /* ---------- Experience ---------- */
     .entry {
       display: grid;
@@ -475,7 +475,7 @@
       line-height: 1.6;
     }
     .exp-project p:last-child { margin-bottom: 0; }
-
+ 
     /* ---------- Skills ---------- */
     .skill-groups { display: grid; gap: 44px; }
     .skill-row {
@@ -510,11 +510,11 @@
       border-top: 1px dashed var(--line);
       overflow-wrap: anywhere;
     }
-
+ 
     /* ---------- Projects: the signature case files ---------- */
     .projects-head { max-width: 62ch; margin-bottom: clamp(28px, 4vw, 48px); }
     .cases { display: grid; gap: clamp(28px, 4vw, 44px); }
-
+ 
     .case {
       background: var(--surface);
       border: 1px solid var(--line);
@@ -528,7 +528,7 @@
       border-color: var(--plum);
       box-shadow: 6px 6px 0 var(--mint);
     }
-
+ 
     .case-head {
       display: flex;
       flex-wrap: wrap;
@@ -553,7 +553,7 @@
     .repo svg { width: 16px; height: 16px; flex: none; color: var(--muted); }
     .repo .path { color: var(--muted); }
     .repo strong { color: var(--link); font-weight: 600; }
-
+ 
     .status {
       display: inline-flex;
       align-items: center;
@@ -574,7 +574,7 @@
       background: var(--mint-ink);
       border-radius: 50%;
     }
-
+ 
     .case-main { display: grid; }
     @media (min-width: 860px) {
       .case-main { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
@@ -582,7 +582,7 @@
     }
     .case-text { padding: clamp(20px, 3vw, 32px); }
     .case-text h3 { margin-bottom: 18px; font-size: clamp(1.5rem, 2.6vw, 1.875rem); }
-
+ 
     .props { display: grid; margin: 0; }
     .props > div {
       display: grid;
@@ -634,7 +634,7 @@
       width: 10px; height: 2px;
       background: var(--plum);
     }
-
+ 
     .case-media {
       position: relative;
       margin: 0;
@@ -660,7 +660,7 @@
     @media (max-width: 859px) {
       .case-media img { height: auto; min-height: 0; }
     }
-
+ 
     .case-foot {
       display: flex;
       flex-wrap: wrap;
@@ -668,13 +668,13 @@
       padding: 16px clamp(20px, 3vw, 32px);
       border-top: 1px solid var(--line);
     }
-
+ 
     .case-main.single { grid-template-columns: minmax(0, 1fr); }
     .case-main.single .case-text { padding-bottom: 0; }
     .case-note { max-width: 62ch; margin: 0 0 20px; }
-
+ 
     .gallery, .gallery-bar, .gallery-dots { --pad: clamp(20px, 3vw, 32px); }
-
+ 
     .gallery-bar {
       display: flex;
       align-items: center;
@@ -728,7 +728,7 @@
       color: var(--ink);
       border-color: var(--line);
     }
-
+ 
     .gallery {
       position: relative;
       display: flex;
@@ -777,7 +777,7 @@
       .case:has(.gallery:not([hidden])) > .case-foot { grid-column: 1 / -1; grid-row: 6; }
       .gallery-item { flex-basis: calc((100% - 12px) / 2); }
     }
-
+ 
     .gallery-item img {
       width: 100%;
       height: auto;
@@ -787,7 +787,7 @@
       transition: opacity 0.15s ease;
     }
     .gallery-item a:hover img { opacity: 0.85; }
-
+ 
     /* ---------- Education ---------- */
     .edu-block + .edu-block { margin-top: 44px; }
     .edu-block > h3 {
@@ -815,7 +815,7 @@
       line-height: 1.3;
     }
     .edu-item p { margin: 0; color: var(--muted); }
-
+ 
     .badge-img {
       width: 72px; height: 72px;
       margin: 0;
@@ -831,7 +831,7 @@
     @media (max-width: 639px) {
       .badge-img { margin-top: 10px; }
     }
-
+ 
     /* ---------- Contact ---------- */
     .contact-intro { max-width: 52ch; margin-bottom: 28px; }
     .contact-list { border-top: 1px solid var(--line); }
@@ -866,7 +866,7 @@
       .contact-row { grid-template-columns: 24px minmax(0, 1fr); }
       .contact-row .value { grid-column: 2; }
     }
-
+ 
     /* ---------- Footer ---------- */
     .site-footer {
       padding: 32px 0 48px;
@@ -882,7 +882,7 @@
     }
     .foot-bar p { margin: 0; }
     .foot-bar a { font-weight: 500; }
-
+ 
     /* ---------- Justified body text ---------- */
     .lead,
     .statement,
@@ -896,7 +896,7 @@
       -webkit-hyphens: auto;
       hyphens: auto;
     }
-
+ 
     /* ---------- Reduced motion ---------- */
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -907,10 +907,10 @@
     }
   </style>
 </head>
-
+ 
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-
+ 
   <header class="site-header">
     <div class="wrap bar">
       <ul class="contact-icons" aria-label="Contact links">
@@ -930,7 +930,7 @@
           </a>
         </li>
       </ul>
-
+ 
       <a class="brand" href="#top" aria-label="Noora Alkhalaqi, back to top">Noora Alkhalaqi</a>
       
       <nav id="site-nav" aria-label="Primary">
@@ -943,7 +943,7 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-
+ 
       <div class="tools">
         <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
@@ -955,9 +955,9 @@
       </div>
     </div>
   </header>
-
+ 
   <main id="main">
-
+ 
     <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
@@ -965,26 +965,26 @@
           <span class="prompt">noora@portfolio:~$</span>
           <span>whoami</span><span class="caret"></span>
         </p>
-
+ 
         <h1 id="hero-title">Noora Alkhalaqi</h1>
-
+ 
         <p class="role">
           <span>Data Scientist</span>
           <span>Cybersecurity Graduate</span>
           <span>Python Developer</span>
         </p>
-
+ 
         <p class="statement">
           A motivated Data Scientist with a cybersecurity background and practical experience in Python, machine learning, data analysis and API integration, developing AI-driven applications. I aim to combine data science and cybersecurity to analyze data, solve complex problems and build secure, intelligent technology solutions.
         </p>
-
+ 
         <a class="btn" href="#projects">
           View my work
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v11M3.5 9L8 13.5 12.5 9"/></svg>
         </a>
       </div>
     </section>
-
+ 
     <!-- About -->
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="wrap split">
@@ -1002,7 +1002,7 @@
         </div>
       </div>
     </section>
-
+ 
     <!-- Experience -->
     <section class="section" id="experience" aria-labelledby="experience-title">
       <div class="wrap split">
@@ -1026,7 +1026,7 @@
         </div>
       </div>
     </section>
-
+ 
     <!-- Skills -->
     <section class="section" id="skills" aria-labelledby="skills-title">
       <div class="wrap split">
@@ -1066,16 +1066,16 @@
         </div>
       </div>
     </section>
-
+ 
     <!-- Projects: structured case files -->
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
         <div class="projects-head">
           <h2 id="projects-title">Projects</h2>
         </div>
-
+ 
         <div class="cases">
-
+ 
           <!-- Case file: Capstone, Customer Service Speech Emotion Analytics -->
           <article class="case" data-case aria-labelledby="case-emotion">
             <header class="case-head">
@@ -1085,7 +1085,7 @@
               </p>
               <span class="status">Capstone project</span>
             </header>
-
+ 
             <div class="case-main single">
               <div class="case-text">
                 <h3 id="case-emotion">Customer Service Speech Emotion Analytics</h3>
@@ -1121,7 +1121,7 @@
                 </dl>
                 </details>
             </div>
-
+ 
             <!-- Screenshots: save them as images/project-4/screenshot-1.png, screenshot-2.png ... Missing files are hidden automatically. -->
             <ul class="gallery" data-gallery data-label="screenshots" tabindex="0" aria-label="Customer Service Speech Emotion Analytics screenshots">
               <li class="gallery-item" data-media><a href="images/project-4/screenshot-1.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 1 full size (opens in a new tab)"><img src="images/project-4/screenshot-1.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 1 of the Customer Service Speech Emotion Analytics project"></a></li>
@@ -1129,7 +1129,7 @@
               <li class="gallery-item" data-media><a href="images/project-4/screenshot-3.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 3 full size (opens in a new tab)"><img src="images/project-4/screenshot-3.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 3 of the Customer Service Speech Emotion Analytics project"></a></li>
               <li class="gallery-item" data-media><a href="images/project-4/screenshot-4.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 4 full size (opens in a new tab)"><img src="images/project-4/screenshot-4.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 4 of the Customer Service Speech Emotion Analytics project"></a></li>
             </ul>
-
+ 
             <footer class="case-foot">
               <a class="btn btn-outline" href="https://github.com/Noora-Alkhalaqi/Customer_Service_Emotion_Analytics_App" target="_blank" rel="noopener noreferrer" aria-label="View Customer Service Speech Emotion Analytics on GitHub (opens in a new tab)">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -1141,7 +1141,7 @@
               </a>
             </footer>
           </article>
-
+ 
           <!-- Case file: Senior project, Wasl -->
           <article class="case" data-case aria-labelledby="case-wasl">
             <header class="case-head">
@@ -1151,7 +1151,7 @@
               </p>
               <span class="status">Senior project</span>
             </header>
-
+ 
             <div class="case-main single">
               <div class="case-text">
                 <h3 id="case-wasl">Wasl: An Integrated Embassy-to-Citizen Platform for Bahrain</h3>
@@ -1187,7 +1187,7 @@
                 </dl>
                 </details>
             </div>
-
+ 
             <!-- Screenshots: save them as images/project-5/screenshot-1.png, screenshot-2.png ... Missing files are hidden automatically. -->
             <ul class="gallery" data-gallery data-label="screenshots" tabindex="0" aria-label="Wasl Embassy-to-Citizen Platform screenshots">
               <li class="gallery-item" data-media><a href="images/project-5/screenshot-1.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 1 full size (opens in a new tab)"><img src="images/project-5/screenshot-1.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 1 of the Wasl Embassy-to-Citizen Platform project"></a></li>
@@ -1196,7 +1196,7 @@
               <li class="gallery-item" data-media><a href="images/project-5/screenshot-4.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 4 full size (opens in a new tab)"><img src="images/project-5/screenshot-4.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 4 of the Wasl Embassy-to-Citizen Platform project"></a></li>
               <li class="gallery-item" data-media><a href="images/project-5/screenshot-5.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 5 full size (opens in a new tab)"><img src="images/project-5/screenshot-5.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 5 of the Wasl Embassy-to-Citizen Platform project"></a></li>
             </ul>
-
+ 
             <footer class="case-foot">
               <a class="btn btn-outline" href="https://youtu.be/8rK4QilsPTw" target="_blank" rel="noopener noreferrer" aria-label="Watch the demo video for Wasl: An Integrated Embassy-to-Citizen Platform for Bahrain (opens in a new tab)">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
@@ -1204,7 +1204,7 @@
               </a>
             </footer>
           </article>
-
+ 
           <!-- Case file: MISTI -->
           <article class="case" data-case aria-labelledby="case-misti">
             <header class="case-head">
@@ -1214,7 +1214,7 @@
               </p>
               <span class="status">MISTI Engineering Program</span>
             </header>
-
+ 
             <div class="case-main single">
               <div class="case-text">
                 <h3 id="case-misti">AI-Based Fluid Loop Monitoring System</h3>
@@ -1250,7 +1250,7 @@
                 </dl>
                 </details>
             </div>
-
+ 
             <ul class="gallery" data-gallery data-label="posters" tabindex="0" aria-label="Project posters">
               <li class="gallery-item" data-media><a href="images/project-1/poster-1-final-final.png" target="_blank" rel="noopener noreferrer" aria-label="Open poster 1 full size (opens in a new tab)"><img src="images/project-1/poster-1-final-final.png" width="800" height="600" loading="lazy" decoding="async" alt="Poster 1 of the AI-Based Fluid Loop Monitoring System project from the MISTI Engineering Program"></a></li>
               <li class="gallery-item" data-media><a href="images/project-1/poster-2-final-final.png" target="_blank" rel="noopener noreferrer" aria-label="Open poster 2 full size (opens in a new tab)"><img src="images/project-1/poster-2-final-final.png" width="800" height="600" loading="lazy" decoding="async" alt="Poster 2 of the AI-Based Fluid Loop Monitoring System project from the MISTI Engineering Program"></a></li>
@@ -1269,7 +1269,7 @@
               </a>
             </footer>
           </article>
-
+ 
           <!-- Case file: News API client-server -->
           <article class="case" data-case aria-labelledby="case-news">
             <header class="case-head">
@@ -1279,7 +1279,7 @@
               </p>
               <span class="status">Client-server system</span>
             </header>
-
+ 
             <div class="case-main single">
               <div class="case-text">
                 <h3 id="case-news">News API Client-Server Architecture</h3>
@@ -1315,7 +1315,7 @@
                 </dl>
                 </details>
             </div>
-
+ 
             <ul class="gallery" data-gallery data-label="screenshots" tabindex="0" aria-label="News API Client-Server Architecture screenshots">
               <li class="gallery-item" data-media><a href="images/Project-2/Screenshot-1.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 1 full size (opens in a new tab)"><img src="images/Project-2/Screenshot-1.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 1 of 6 of the News API Client-Server Architecture project"></a></li>
               <li class="gallery-item" data-media><a href="images/Project-2/Screenshot-2.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 2 full size (opens in a new tab)"><img src="images/Project-2/Screenshot-2.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 2 of 6 of the News API Client-Server Architecture project"></a></li>
@@ -1324,7 +1324,7 @@
               <li class="gallery-item" data-media><a href="images/Project-2/Screenshot-5.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 5 full size (opens in a new tab)"><img src="images/Project-2/Screenshot-5.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 5 of 6 of the News API Client-Server Architecture project"></a></li>
               <li class="gallery-item" data-media><a href="images/Project-2/Screenshot-6.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 6 full size (opens in a new tab)"><img src="images/Project-2/Screenshot-6.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 6 of 6 of the News API Client-Server Architecture project"></a></li>
             </ul>
-
+ 
             <footer class="case-foot">
               <a class="btn btn-outline" href="https://github.com/Noora-Alkhalaqi/Clinet_Server_API_system" target="_blank" rel="noopener noreferrer" aria-label="View News API Client-Server Architecture on GitHub (opens in a new tab)">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -1336,7 +1336,7 @@
               </a>
             </footer>
           </article>
-
+ 
           <!-- Case file: Recipe Manager -->
           <article class="case" data-case aria-labelledby="case-recipe">
             <header class="case-head">
@@ -1346,7 +1346,7 @@
               </p>
               <span class="status">Software project</span>
             </header>
-
+ 
             <div class="case-main single">
               <div class="case-text">
                 <h3 id="case-recipe">Recipe Manager</h3>
@@ -1378,7 +1378,7 @@
                 </dl>
                 </details>
             </div>
-
+ 
             <ul class="gallery" data-gallery data-label="screenshots" tabindex="0" aria-label="Recipe Manager screenshots">
               <li class="gallery-item" data-media><a href="images/project-3/Screenshot-1.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 1 full size (opens in a new tab)"><img src="images/project-3/Screenshot-1.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 1 of the Recipe Manager project"></a></li>
               <li class="gallery-item" data-media><a href="images/project-3/Screenshot-2.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 2 full size (opens in a new tab)"><img src="images/project-3/Screenshot-2.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 2 of the Recipe Manager project"></a></li>
@@ -1401,7 +1401,7 @@
               </a>
             </footer>
           </article>
-
+ 
           <!-- Case file 1 -->
           <article class="case" data-case aria-labelledby="case-nyc">
             <header class="case-head">
@@ -1411,7 +1411,7 @@
               </p>
               <span class="status">Exploratory analysis</span>
             </header>
-
+ 
             <div class="case-main single">
               <div class="case-text">
                 <h3 id="case-nyc">NYC Property Analysis</h3>
@@ -1450,7 +1450,7 @@
                 </dl>
                 </details>
             </div>
-
+ 
             <ul class="gallery" data-gallery data-label="images" tabindex="0" aria-label="NYC Property Analysis images">
               <li class="gallery-item" data-media><a href="images/project-4/1.png" target="_blank" rel="noopener noreferrer" aria-label="Open image 1 full size (opens in a new tab)"><img src="images/project-4/1.png" width="800" height="600" loading="lazy" decoding="async" alt="Image 1 of 10 from the NYC Property Analysis project"></a></li>
               <li class="gallery-item" data-media><a href="images/project-4/2.png" target="_blank" rel="noopener noreferrer" aria-label="Open image 2 full size (opens in a new tab)"><img src="images/project-4/2.png" width="800" height="600" loading="lazy" decoding="async" alt="Image 2 of 10 from the NYC Property Analysis project"></a></li>
@@ -1463,7 +1463,7 @@
               <li class="gallery-item" data-media><a href="images/project-4/9.png" target="_blank" rel="noopener noreferrer" aria-label="Open image 9 full size (opens in a new tab)"><img src="images/project-4/9.png" width="800" height="600" loading="lazy" decoding="async" alt="Image 9 of 10 from the NYC Property Analysis project"></a></li>
               <li class="gallery-item" data-media><a href="images/project-4/10.png" target="_blank" rel="noopener noreferrer" aria-label="Open image 10 full size (opens in a new tab)"><img src="images/project-4/10.png" width="800" height="600" loading="lazy" decoding="async" alt="Image 10 of 10 from the NYC Property Analysis project"></a></li>
             </ul>
-
+ 
             <footer class="case-foot">
               <a class="btn btn-outline" href="https://github.com/Noora-Alkhalaqi/NYC-Property-Sales-Analysis" target="_blank" rel="noopener noreferrer" aria-label="View NYC Property Analysis on GitHub (opens in a new tab)">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -1471,7 +1471,7 @@
               </a>
             </footer>
           </article>
-
+ 
           <!-- Case file 2 -->
           <article class="case" data-case aria-labelledby="case-olist">
             <header class="case-head">
@@ -1481,7 +1481,7 @@
               </p>
               <span class="status">Operations analysis</span>
             </header>
-
+ 
             <div class="case-main single">
               <div class="case-text">
                 <h3 id="case-olist">Olist Shipping Company Evaluation</h3>
@@ -1520,7 +1520,7 @@
                 </dl>
                 </details>
             </div>
-
+ 
             <ul class="gallery" data-gallery data-label="images" tabindex="0" aria-label="Olist Shipping Company Evaluation images">
               <li class="gallery-item" data-media><a href="images/project-5/1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image 1 full size (opens in a new tab)"><img src="images/project-5/1.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Image 1 of 33 from the Olist Shipping Company Evaluation project"></a></li>
               <li class="gallery-item" data-media><a href="images/project-5/2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image 2 full size (opens in a new tab)"><img src="images/project-5/2.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Image 2 of 33 from the Olist Shipping Company Evaluation project"></a></li>
@@ -1556,7 +1556,7 @@
               <li class="gallery-item" data-media><a href="images/project-5/32.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image 32 full size (opens in a new tab)"><img src="images/project-5/32.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Image 32 of 33 from the Olist Shipping Company Evaluation project"></a></li>
               <li class="gallery-item" data-media><a href="images/project-5/33.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open image 33 full size (opens in a new tab)"><img src="images/project-5/33.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Image 33 of 33 from the Olist Shipping Company Evaluation project"></a></li>
             </ul>
-
+ 
             <footer class="case-foot">
               <a class="btn btn-outline" href="https://github.com/Noora-Alkhalaqi/Data-Sprint-Project" target="_blank" rel="noopener noreferrer" aria-label="View Olist Shipping Company Evaluation on GitHub (opens in a new tab)">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -1564,11 +1564,11 @@
               </a>
             </footer>
           </article>
-
+ 
         </div>
       </div>
     </section>
-
+ 
     <!-- Education and certifications -->
     <section class="section" id="education" aria-labelledby="education-title">
       <div class="wrap split">
@@ -1593,7 +1593,7 @@
               </li>
             </ul>
           </div>
-
+ 
           <div class="edu-block">
             <h3>Certifications</h3>
             <ul class="edu-list">
@@ -1614,7 +1614,7 @@
         </div>
       </div>
     </section>
-
+ 
     <!-- Contact -->
     <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="wrap split">
@@ -1640,24 +1640,24 @@
         </div>
       </div>
     </section>
-
+ 
   </main>
-
+ 
   <footer class="site-footer">
     <div class="wrap foot-bar">
       <p>&copy; <span id="year">2026</span> Noora Alkhalaqi</p>
       <a href="#top">Back to top</a>
     </div>
   </footer>
-
+ 
   <script>
     (function () {
       var root = document.documentElement;
-
+ 
       /* Footer year */
       var yearEl = document.getElementById('year');
       if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
-
+ 
       /* Theme toggle (light is the default) */
       var themeBtn = document.getElementById('theme-toggle');
       function syncThemeLabel() {
@@ -1672,7 +1672,7 @@
         try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
         syncThemeLabel();
       });
-
+ 
       /* Mobile menu */
       var navBtn = document.getElementById('nav-toggle');
       var navList = document.getElementById('nav-list');
@@ -1696,7 +1696,7 @@
       window.addEventListener('resize', function () {
         if (window.innerWidth >= 860) { setMenu(false); }
       });
-
+ 
       /* Highlight the current section in the navigation */
       var links = Array.prototype.slice.call(navList.querySelectorAll('a[href^="#"]'));
       var map = {};
@@ -1715,12 +1715,12 @@
           if (section) { observer.observe(section); }
         });
       }
-
+ 
       /* Galleries: arrow buttons and dots to scroll through the pictures */
       var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var chevronLeft = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
       var chevronRight = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
-
+ 
       Array.prototype.forEach.call(document.querySelectorAll('[data-gallery]'), function (track) {
         var label = track.getAttribute('data-label') || 'images';
         var bar = document.createElement('div');
@@ -1732,19 +1732,19 @@
             '<button type="button" class="icon-btn" data-dir="1" aria-label="Next ' + label + '">' + chevronRight + '</button>' +
           '</div>';
         track.parentNode.insertBefore(bar, track);
-
+ 
         var dots = document.createElement('div');
         dots.className = 'gallery-dots';
         track.parentNode.insertBefore(dots, track.nextSibling);
-
+ 
         var count = bar.querySelector('.gallery-count');
         var prev = bar.querySelector('[data-dir="-1"]');
         var next = bar.querySelector('[data-dir="1"]');
-
+ 
         function visibleItems() {
           return Array.prototype.filter.call(track.children, function (li) { return !li.hidden; });
         }
-
+ 
         /* How many pictures fit in view right now, and how far one picture moves */
         function metrics() {
           var list = visibleItems();
@@ -1755,7 +1755,7 @@
           var per = itemW ? Math.max(1, Math.round((inner + gap) / (itemW + gap))) : 2;
           return { list: list, pad: pad, step: itemW + gap, per: per };
         }
-
+ 
         function update() {
           var m = metrics();
           var total = m.list.length;
@@ -1763,7 +1763,7 @@
           dots.hidden = bar.hidden;
           track.style.paddingBottom = bar.hidden ? 'var(--pad)' : '';
           if (bar.hidden) { return; }
-
+ 
           var first = 0, best = Infinity;
           m.list.forEach(function (li, i) {
             var d = Math.abs(li.offsetLeft - m.pad - track.scrollLeft);
@@ -1774,7 +1774,7 @@
           count.textContent = (last > first + 1 ? (first + 1) + ' to ' + last : String(first + 1)) + ' of ' + total;
           prev.disabled = track.scrollLeft <= 2;
           next.disabled = track.scrollLeft >= maxScroll - 2;
-
+ 
           var pages = Math.ceil(total / m.per);
           var active = next.disabled ? pages - 1 : Math.floor(first / m.per);
           if (dots.children.length !== pages || dots.getAttribute('data-per') !== String(m.per)) {
@@ -1797,12 +1797,12 @@
             else { btn.removeAttribute('aria-current'); }
           });
         }
-
+ 
         function page(dir) {
           var m = metrics();
           track.scrollBy({ left: dir * m.step * m.per, behavior: reduceMotion ? 'auto' : 'smooth' });
         }
-
+ 
         dots.addEventListener('click', function (e) {
           var btn = e.target.closest('.gallery-dot');
           if (!btn) { return; }
@@ -1821,7 +1821,7 @@
         window.addEventListener('resize', update);
         update();
       });
-
+ 
       /* Catch images that already failed before the listeners ran */
       Array.prototype.forEach.call(document.images, function (img) {
         if (img.complete && img.naturalWidth === 0 && img.currentSrc) {
@@ -1832,3 +1832,4 @@
   </script>
 </body>
 </html>
+ 
