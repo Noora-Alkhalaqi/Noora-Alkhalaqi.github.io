@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Noora Alkhalaqi | Data Scientist, Cybersecurity Undergraduate, Python Developer</title>
-  <meta name="description" content="Portfolio of Noora Alkhalaqi: a Data Scientist and Cybersecurity undergraduate with practical experience in Python, machine learning, data analysis and API integration.">
+  <title>Noora Alkhalaqi | Data Scientist, Cybersecurity Graduate, Python Developer</title>
+  <meta name="description" content="Portfolio of Noora Alkhalaqi: a Data Scientist and Cybersecurity graduate with practical experience in Python, machine learning, data analysis and API integration.">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Noora Alkhalaqi | Data Scientist, Cybersecurity Undergraduate, Python Developer">
+  <meta property="og:title" content="Noora Alkhalaqi | Data Scientist, Cybersecurity Graduate, Python Developer">
   <meta property="og:description" content="Combining data science and cybersecurity to analyze data, solve complex problems and build secure, intelligent technology solutions.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -970,7 +970,7 @@
 
         <p class="role">
           <span>Data Scientist</span>
-          <span>Cybersecurity Undergraduate</span>
+          <span>Cybersecurity Graduate</span>
           <span>Python Developer</span>
         </p>
 
@@ -991,7 +991,7 @@
         <div class="split-label"><h2 id="about-title">About</h2></div>
         <div>
           <p class="lead">
-            I am a Cybersecurity student at the University of Bahrain and a Data Science Bootcamp Fellow at General Assembly, with hands-on experience across IT operations, data analytics and security fundamentals from my internship at BQA.
+            I hold a B.S. in Cybersecurity from the University of Bahrain and completed the Data Science Bootcamp at General Assembly, with hands-on experience across IT operations, data analytics and security fundamentals from my internship at BQA.
           </p>
           <p class="lead">
             My interest in data science began in a program where I built a machine learning and AI solution. I enjoyed working with data, finding patterns and using analysis to solve problems, and I have since developed my skills in Python, Pandas, data analysis and visualization.
@@ -1075,6 +1075,135 @@
         </div>
 
         <div class="cases">
+
+          <!-- Case file: Capstone, Customer Service Speech Emotion Analytics -->
+          <article class="case" data-case aria-labelledby="case-emotion">
+            <header class="case-head">
+              <p class="repo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 2.5h9.5v11H4.5A1.5 1.5 0 0 1 3 12V2.5z"/><path d="M3 11.5h9.5"/></svg>
+                <span><span class="path">projects /</span> <strong>customer-service-emotion-analytics</strong></span>
+              </p>
+              <span class="status">Capstone project</span>
+            </header>
+
+            <div class="case-main single">
+              <div class="case-text">
+                <h3 id="case-emotion">Customer Service Speech Emotion Analytics</h3>
+                <p class="case-note">A Streamlit app that analyzes English customer-service calls, uploaded or live, separating the two speakers, predicting the emotion of each speech segment over time and writing a short AI call report. Built as my capstone project for the General Assembly Data Science Bootcamp in November 2026.</p>
+                </div>
+              <details class="case-details">
+                  <summary>
+                    <svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6L8 10.5 12.5 6"/></svg>
+                    <span class="label-closed">Show project details</span>
+                    <span class="label-open">Hide project details</span>
+                  </summary>
+                  <dl class="props">
+                  <div>
+                    <dt>Problem</dt>
+                    <dd>Reviewing customer-service calls one by one is slow, and a single overall label misses how a customer's emotion changes during a call, which makes calls hard to compare.</dd>
+                  </div>
+                  <div>
+                    <dt>Approach</dt>
+                    <dd>Separated the Agent and the Customer with pyannote speaker diarization, then classified each speech segment with a WavLM audio model combined with a text model on a Whisper transcript. A locally run Qwen2.5 model writes the call report, with unsupported items removed and sensitive data redacted.</dd>
+                  </div>
+                  <div>
+                    <dt>Outcome</dt>
+                    <dd>On the MELD test set (2,610 utterances, 7 emotions), fusing audio and text reached 56.6% accuracy, ahead of audio alone (45.9%), text alone (54.3%) and the always-neutral baseline (48.1%). The result is a working prototype that turns calls into time-stamped insights, with labels presented as model predictions rather than confirmed emotions.</dd>
+                  </div>
+                  <div>
+                    <dt>Features</dt>
+                    <dd>Per-speaker emotion timeline, duration and percentage charts, KPI cards, a segment-level table, a live two-device call mode with emotion updates every few seconds, Telegram call links and an offline HTML report export.</dd>
+                  </div>
+                  <div>
+                    <dt>Tools</dt>
+                    <dd class="tools-row">Python / Streamlit / PyTorch / Transformers / WavLM / Whisper / pyannote.audio / scikit-learn / Qwen2.5 / Plotly</dd>
+                  </div>
+                </dl>
+                </details>
+            </div>
+
+            <!-- Screenshots: save them as images/project-4/screenshot-1.png, screenshot-2.png ... Missing files are hidden automatically. -->
+            <ul class="gallery" data-gallery data-label="screenshots" tabindex="0" aria-label="Customer Service Speech Emotion Analytics screenshots">
+              <li class="gallery-item" data-media><a href="images/project-4/screenshot-1.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 1 full size (opens in a new tab)"><img src="images/project-4/screenshot-1.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 1 of the Customer Service Speech Emotion Analytics project"></a></li>
+              <li class="gallery-item" data-media><a href="images/project-4/screenshot-2.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 2 full size (opens in a new tab)"><img src="images/project-4/screenshot-2.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 2 of the Customer Service Speech Emotion Analytics project"></a></li>
+              <li class="gallery-item" data-media><a href="images/project-4/screenshot-3.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 3 full size (opens in a new tab)"><img src="images/project-4/screenshot-3.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 3 of the Customer Service Speech Emotion Analytics project"></a></li>
+              <li class="gallery-item" data-media><a href="images/project-4/screenshot-4.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 4 full size (opens in a new tab)"><img src="images/project-4/screenshot-4.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 4 of the Customer Service Speech Emotion Analytics project"></a></li>
+            </ul>
+
+            <footer class="case-foot">
+              <a class="btn btn-outline" href="https://github.com/Noora-Alkhalaqi/Customer_Service_Emotion_Analytics_App" target="_blank" rel="noopener noreferrer" aria-label="View Customer Service Speech Emotion Analytics on GitHub (opens in a new tab)">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                View on GitHub
+              </a>
+              <a class="btn btn-outline" href="https://youtu.be/vTjuniYPZdE" target="_blank" rel="noopener noreferrer" aria-label="Watch the demo video for Customer Service Speech Emotion Analytics (opens in a new tab)">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+                Watch demo video
+              </a>
+            </footer>
+          </article>
+
+          <!-- Case file: Senior project, Wasl -->
+          <article class="case" data-case aria-labelledby="case-wasl">
+            <header class="case-head">
+              <p class="repo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 2.5h9.5v11H4.5A1.5 1.5 0 0 1 3 12V2.5z"/><path d="M3 11.5h9.5"/></svg>
+                <span><span class="path">projects /</span> <strong>wasl-e2c-platform</strong></span>
+              </p>
+              <span class="status">Senior project</span>
+            </header>
+
+            <div class="case-main single">
+              <div class="case-text">
+                <h3 id="case-wasl">Wasl: An Integrated Embassy-to-Citizen Platform for Bahrain</h3>
+                <p class="case-note">A bilingual web platform that brings seven consular and student-support services of the Embassy of the Kingdom of Bahrain in London into one place, built by a team of two as my senior project at the University of Bahrain in December 2026.</p>
+                </div>
+              <details class="case-details">
+                  <summary>
+                    <svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6L8 10.5 12.5 6"/></svg>
+                    <span class="label-closed">Show project details</span>
+                    <span class="label-open">Hide project details</span>
+                  </summary>
+                  <dl class="props">
+                  <div>
+                    <dt>Problem</dt>
+                    <dd>Bahrain's consular services and embassy communication are spread across different platforms and traditional channels, making it hard for citizens abroad to access services, submit requests and follow their progress in one system.</dd>
+                  </div>
+                  <div>
+                    <dt>Approach</dt>
+                    <dd>Reviewed Bahraini and international digital consular services, then gathered requirements through a questionnaire with 211 responses. Designed and built a Laravel MVC application with separate roles for citizens, embassy staff and administrators, email OTP verification, hashed passwords and encrypted passport numbers.</dd>
+                  </div>
+                  <div>
+                    <dt>Outcome</dt>
+                    <dd>A working prototype backed by an automated test suite of 606 passing tests and 9,818 assertions. In usability testing with 16 participants, every participant agreed or strongly agreed that the design was clear and visually appealing.</dd>
+                  </div>
+                  <div>
+                    <dt>Features</dt>
+                    <dd>Service request submission and tracking, appointment booking, secure messaging, travel registration and alerts, staff and admin reports with charts, English and Arabic layouts, and the Msafer AI assistant.</dd>
+                  </div>
+                  <div>
+                    <dt>Tools</dt>
+                    <dd class="tools-row">Laravel 12 / PHP / MariaDB / Blade / JavaScript / Chart.js / Chatbase / Git</dd>
+                  </div>
+                </dl>
+                </details>
+            </div>
+
+            <!-- Screenshots: save them as images/project-5/screenshot-1.png, screenshot-2.png ... Missing files are hidden automatically. -->
+            <ul class="gallery" data-gallery data-label="screenshots" tabindex="0" aria-label="Wasl Embassy-to-Citizen Platform screenshots">
+              <li class="gallery-item" data-media><a href="images/project-5/screenshot-1.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 1 full size (opens in a new tab)"><img src="images/project-5/screenshot-1.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 1 of the Wasl Embassy-to-Citizen Platform project"></a></li>
+              <li class="gallery-item" data-media><a href="images/project-5/screenshot-2.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 2 full size (opens in a new tab)"><img src="images/project-5/screenshot-2.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 2 of the Wasl Embassy-to-Citizen Platform project"></a></li>
+              <li class="gallery-item" data-media><a href="images/project-5/screenshot-3.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 3 full size (opens in a new tab)"><img src="images/project-5/screenshot-3.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 3 of the Wasl Embassy-to-Citizen Platform project"></a></li>
+              <li class="gallery-item" data-media><a href="images/project-5/screenshot-4.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 4 full size (opens in a new tab)"><img src="images/project-5/screenshot-4.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 4 of the Wasl Embassy-to-Citizen Platform project"></a></li>
+              <li class="gallery-item" data-media><a href="images/project-5/screenshot-5.png" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot 5 full size (opens in a new tab)"><img src="images/project-5/screenshot-5.png" width="800" height="600" loading="lazy" decoding="async" alt="Screenshot 5 of the Wasl Embassy-to-Citizen Platform project"></a></li>
+            </ul>
+
+            <footer class="case-foot">
+              <a class="btn btn-outline" href="https://youtu.be/8rK4QilsPTw" target="_blank" rel="noopener noreferrer" aria-label="Watch the demo video for Wasl: An Integrated Embassy-to-Citizen Platform for Bahrain (opens in a new tab)">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+                Watch demo video
+              </a>
+            </footer>
+          </article>
 
           <!-- Case file: MISTI -->
           <article class="case" data-case aria-labelledby="case-misti">
@@ -1449,14 +1578,14 @@
             <h3>Degrees and programs</h3>
             <ul class="edu-list">
               <li class="edu-item">
-                <p class="when">Expected 2027</p>
+                <p class="when">Graduated 2026</p>
                 <div>
                   <h4>B.S. in Cybersecurity</h4>
                   <p>University of Bahrain</p>
                 </div>
               </li>
               <li class="edu-item">
-                <p class="when">Sep 2026 to present</p>
+                <p class="when">Sep 2026 to Dec 2026</p>
                 <div>
                   <h4>Data Science Bootcamp Program</h4>
                   <p>General Assembly, Bahrain</p>
